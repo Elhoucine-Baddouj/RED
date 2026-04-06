@@ -1,0 +1,88 @@
+{
+  "http_config": {
+    "method": "POST",
+    "uris": ["/api/status", "/updates/check.php", "/sync"],
+    "user_agents": [
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+      "OutlookIos/5.0"
+    ],
+    "headers": {
+      "Accept": "*/*",
+      "Accept-Language": "en-US,en;q=0.9",
+      "X-Office-Version": "365"
+    },
+    "host_rotation": false
+  },
+  "beacon_config": {
+    "jitter": 0.3,
+    "timeout": 10,
+    "max_retries": 3
+  },
+  "domain_fronting_config": {
+    "enabled": false
+  },
+  "encryption_config": {
+    "generate_key": true,
+    "hmac_enabled": true
+  }
+}
+
+
+
+----------------------------------------------
+
+
+GET / : dashboard UI ou status JSON si pas de fichier UI. (implémentation : server/main.py)
+GET /api/status : status bref du service. (server/main.py)
+GET /api/health : health détaillé (mode lab, résumé listeners/agents/db). (server/main.py)
+Authentification & enregistrement (prefix /api/auth)
+
+POST /api/auth/register : enregistre un agent auprès d’un listener (registration). Renvoie agent_id, interval/jitter dans le lab. (safe: server/routes/auth_safe.py; prod: server/routes/auth.py)
+POST /api/auth/login : connexion opérateur, renvoie JWT (lab: cred admin/password). (server/routes/auth_safe.py)
+GET /api/auth/verify : vérifie un token JWT. (server/routes/auth_safe.py)
+POST /api/auth/agent/verify : vérifie une API key agent (valide pour listener). (server/routes/auth_safe.py)
+Agents (prefix /api/agents)
+
+GET /api/agents/ : lister tous les agents. (safe: renvoie agents simulés via listener_lab, voir server/routes/agents_safe.py; prod: server/routes/agents.py)
+GET /api/agents/{agent_id} : récupérer les détails d’un agent. (server/routes/agents_safe.py, server/routes/agents.py)
+POST /api/agents/{agent_id}/tasks : créer une tâche pour un agent (tasking). En mode lab cette route retourne 410 (disabled); en prod crée une tâche en DB. (server/routes/agents_safe.py, server/routes/agents.py)
+GET /api/agents/{agent_id}/tasks : récupérer tâches pending pour un agent (lab: vide; prod: liste depuis DB). (server/routes/agents_safe.py, server/routes/agents.py)
+POST /api/agents/{agent_id}/callback : endpoint de callback des agents pour envoyer résultats d’exécution (en prod le serveur logge; lab forward vers record_heartbeat). (server/routes/agents_safe.py, server/routes/agents.py)
+DELETE /api/agents/{agent_id} : supprimer / retirer un agent (lab: supprime session simulée; prod: TODO/mark as dead). (server/routes/agents_safe.py, server/routes/agents.py)
+POST /api/agents/{agent_id}/update_status : mettre à jour statut (alive|dead|sleeping|unknown). (server/routes/agents_safe.py, server/routes/agents.py)
+Listeners (prefix /api/listeners) — administration & lab
+(Deux variantes : routes “safe” pour lab server/routes/listeners_safe.py et routes générales server/routes/listeners.py. Les endpoints sont similaires.)
+
+GET /api/listeners/ : lister listeners. (server/routes/listeners_safe.py)
+POST /api/listeners/ : créer un listener (valide la loopback/port en lab). (server/routes/listeners_safe.py, server/routes/listeners.py)
+GET /api/listeners/{listener_id} : récupérer un listener. (server/routes/listeners_safe.py)
+PUT /api/listeners/{listener_id} : mettre à jour config d’un listener. (server/routes/listeners_safe.py)
+DELETE /api/listeners/{listener_id} : supprimer un listener. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/start : démarrer/mettre online le listener. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/stop : arrêter le listener. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/restart : restart (stop → start). (server/routes/listeners_safe.py)
+GET /api/listeners/{listener_id}/stats : obtenir statistiques agrégées du listener. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/stats/update : mettre à jour compteurs/stats (incrément/set). (server/routes/listeners_safe.py)
+GET /api/listeners/{listener_id}/errors : lister erreurs récentes du listener. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/errors/add : ajouter une erreur au listener. (server/routes/listeners_safe.py)
+GET /api/listeners/status/summary : résumé global des listeners. (server/routes/listeners_safe.py)
+GET /api/listeners/history : historique des événements listeners. (server/routes/listeners_safe.py)
+POST /api/listeners/{listener_id}/heartbeat : endpoint où les agents envoient heartbeat/registration (cœur du flux Beacon en lab). Traite et crée/actualise sessions d’agents simulés et génère observations/outliers. (implémentation : server/routes/listeners_safe.py → server/modules/listener_lab.py)
+GET /api/listeners/{listener_id}/user-agent : retourne un UA aléatoire du profile. (server/routes/listeners_safe.py)
+GET /api/listeners/{listener_id}/uri : retourne une URI profilée aléatoire. (server/routes/listeners_safe.py)
+GET /api/listeners/{listener_id}/headers : retourne headers profilés. (server/routes/listeners_safe.py)
+GET /api/listeners/profiles/list : lister profils prédéfinis (amazon, google, ms365, etc.). (server/routes/listeners_safe.py)
+GET /api/listeners/profiles/{profile_type} : récupérer le profil détaillé. (server/routes/listeners_safe.py)
+POST /api/listeners/profiles/apply/{profile_type}/{listener_id} : appliquer un profile à un listener (met à jour config). (server/routes/listeners_safe.py)
+GET /api/listeners/{listener_id}/export : export JSON du listener (profile + recent history + simulated agents). (server/routes/listeners_safe.py)
+POST /api/listeners/import : importer profile JSON (create listener). (server/routes/listeners_safe.py)
+MITRE & reporting
+
+GET /api/mitre/techniques : retourne toutes les techniques de persistence et sous-techniques (mapping). (server/main.py → module server/modules/mitre_mapper.py)
+GET /api/mitre/technique/{code} : détails pour un code MITRE spécifique. (server/main.py)
+Endpoints de test / utilitaires
+
+POST /api/test/encrypt : test crypto AES‑256‑GCM (encrypt/decrypt self-test). (server/main.py)
+POST /api/test/register-agent : crée un enregistrement simulé d’agent pour tests (utilise listener_manager.register_simulated_agent). (server/main.py)
+Static / UI
+
