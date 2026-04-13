@@ -1,0 +1,3872 @@
+﻿{
+  "timestamp": "2026-04-06T17:09:53.6799604+08:00",
+  "system": {
+    "MachineName": "ACE",
+    "UserName": "houss",
+    "Domain": "ACE",
+    "OsVersion": "Microsoft Windows NT 10.0.26200.0",
+    "IsAdministrator": true,
+    "IPv4Addresses": [
+      "192.168.1.17",
+      "192.168.56.1"
+    ],
+    "CpuName": "AMD Ryzen 5 PRO 2500U w/ Radeon Vega Mobile Gfx",
+    "CpuCoreCount": 4,
+    "TotalMemoryMb": 15261
+  },
+  "riskLevel": "CRITICAL",
+  "findingCount": 385,
+  "findings": [
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\GoogleSystem\\GoogleUpdater\\GoogleUpdaterTaskSystem148.0.7730.0{FF660F89-C51D-46F4-AD21-8806B38D7B0A}",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0\\updater.exe",
+      "principal": "NT AUTHORITY\\SYSTEM (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\Lenovo\\Power Manager\\Uninstall task",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\SysWOW64\\PowerMgrInst.exe",
+      "principal": "NT AUTHORITY\\SYSTEM (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineCore{BB0E63BF-DD91-4FD8-A7F9-B810D1F6D1C5}",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineUA{14B7AAF9-2ABE-4DAD-A390-8B4BFC596272}",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cache Maintenance",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cleanup",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Scheduled Scan",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Binary",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Verification",
+      "severity": "CRITICAL",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task points to an executable writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Fortemedia APO Control Service (FMAPOService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32\\FMService64.exe",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Google Chrome Elevation Service (GoogleChromeElevationService) (GoogleChromeElevationService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Google\\Chrome\\Application\\146.0.7680.178\\elevation_service.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService) (MicrosoftCopilotElevationService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\Copilot\\Application\\146.0.3856.97\\elevation_service.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Defender Antivirus Service (WinDefend)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MsMpEng.exe",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Defender Core Service (MDCoreSvc)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpDefenderCoreService.exe",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Edge Elevation Service (MicrosoftEdgeElevationService) (MicrosoftEdgeElevationService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\146.0.3856.97\\elevation_service.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Edge Update Service (edgeupdate) (edgeupdate)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Edge Update Service (edgeupdatem) (edgeupdatem)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "ProtonVPN Service (ProtonVPN Service)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Proton\\VPN\\v4.3.12\\ProtonVPNService.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "ProtonVPN WireGuard (ProtonVPN WireGuard)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Proton\\VPN\\v4.3.12\\ProtonVPN.WireGuardService.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Realtek Bluetooth Device Manager Service (RtkBtManServ)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\RtkBtManServ.exe",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Service de mise \u00E0 jour Google (GoogleUpdaterService148.0.7730.0) (GoogleUpdaterService148.0.7730.0)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0\\updater.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Service interne de mise \u00E0 jour Google (GoogleUpdaterInternalService148.0.7730.0) (GoogleUpdaterInternalService148.0.7730.0)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0\\updater.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "SynTPEnhService (SynTPEnhService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32\\SynTPEnhService.exe",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "VirtualBox system service (VBoxSDS)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Oracle\\VirtualBox\\VBoxSDS.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Visual Studio Installer Elevation Service (VSInstallerElevationService)",
+      "severity": "CRITICAL",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\VSInstallerElevationService.exe",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Registry Key",
+      "target": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "severity": "HIGH",
+      "category": "Registry",
+      "description": "The current identity can modify a sensitive machine-wide registry location.",
+      "evidencePath": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "principal": null,
+      "state": null
+    },
+    {
+      "type": "Writable Registry Key",
+      "target": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "severity": "HIGH",
+      "category": "Registry",
+      "description": "The current identity can modify a sensitive machine-wide registry location.",
+      "evidencePath": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "principal": null,
+      "state": null
+    },
+    {
+      "type": "Writable Registry Key",
+      "target": "HKLM\\SYSTEM\\CurrentControlSet\\Services",
+      "severity": "HIGH",
+      "category": "Registry",
+      "description": "The current identity can modify a sensitive machine-wide registry location.",
+      "evidencePath": "HKLM\\SYSTEM\\CurrentControlSet\\Services",
+      "principal": null,
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\GoogleSystem\\GoogleUpdater\\GoogleUpdaterTaskSystem148.0.7730.0{FF660F89-C51D-46F4-AD21-8806B38D7B0A}",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0",
+      "principal": "NT AUTHORITY\\SYSTEM (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Lenovo\\Power Manager\\Uninstall task",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\SysWOW64",
+      "principal": "NT AUTHORITY\\SYSTEM (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineCore{BB0E63BF-DD91-4FD8-A7F9-B810D1F6D1C5}",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe /c",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineCore{BB0E63BF-DD91-4FD8-A7F9-B810D1F6D1C5}",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineUA{14B7AAF9-2ABE-4DAD-A390-8B4BFC596272}",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe /ua /installsource scheduler",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\MicrosoftEdgeUpdateTaskMachineUA{14B7AAF9-2ABE-4DAD-A390-8B4BFC596272}",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\AppID\\PolicyConverter",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\AppID\\VerifiedPublisherCertStoreCheck",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-19 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Application Experience\\MareBackup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser Exp",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Application Experience\\SdbinstMergeDbTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\ApplicationData\\CleanupTemporaryState",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\ApplicationData\\DsSvcCleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\AppxDeploymentClient\\Pre-staged app cleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\AppxDeploymentClient\\UCPD velocity",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Autochk\\Proxy",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Bluetooth\\UninstallDeviceTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\capabilityaccessmanager\\maintenancetasks",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Chkdsk\\SyspartRepair",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Clip\\License Validation",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Defrag\\ScheduledDefrag",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Device Information\\Device",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Diagnosis\\UnexpectedCodepath",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\DirectX\\DirectXDatabaseUpdater",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\DirectX\\DXGIAdapterCache",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\DiskFootprint\\Diagnostics",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenarioDownload",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Hotpatch\\Monitoring",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Kernel\\La57Cleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Management\\Provisioning\\Cellular",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Management\\Provisioning\\Logon",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Management\\Provisioning\\MdmDiagnosticsCleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Management\\Provisioning\\Retry",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Management\\Provisioning\\RunOnReboot",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\MUI\\LPRemove",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\PCRPF\\PCR Prediction Framework Firmware Update Task",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Plug and Play\\Sysprep Generalize Drivers",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\PushToInstall\\LoginCheck",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\RemoteAssistance\\RemoteAssistanceTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Servicing\\OOBEFodSetup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Shell\\FamilySafetyMonitor",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\SpacePort\\SpaceAgentTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\SpacePort\\SpaceManagerTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\StateRepository\\MaintenanceTasks",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Storage Tiers Management\\Storage Tiers Optimization",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Subscription\\EnableLicenseAcquisition",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Sysmain\\WsSwapAssessmentTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\SystemRestore\\SR",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Time Synchronization\\SynchronizeTime",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-19 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Time Zone\\SynchronizeTimeZone",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Report policies",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Maintenance Work",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan Static Task",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Wake To Work",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Work",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\Start Oobe Expedite Work",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\StartOobeAppsScanAfterUpdate",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\StartOobeAppsScan_LicenseAccepted",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\UIEOrchestrator",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (LeastPrivilege)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\USO_UxBroker",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UpdateOrchestrator\\UUS Failover Task",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UPnP\\UPnPHostConfig",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\UsageAndQualityInsights\\UsageAndQualityInsights-MaintenanceTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\Windows\\System32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cache Maintenance",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe -IdleTask -TaskName WdCacheMaintenance",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cache Maintenance",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe -IdleTask -TaskName WdCleanup",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Cleanup",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Scheduled Scan",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe Scan -ScheduleJob -ScanTrigger 55 -IdleScheduledJob",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Scheduled Scan",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Unquoted Scheduled Task Path",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Verification",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task references an executable path with spaces that is not quoted.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\MpCmdRun.exe -IdleTask -TaskName WdVerification",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Defender\\Windows Defender Verification",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Windows Filtering Platform\\BfeOnServiceStartTypeChange",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\Windows\\Workplace Join\\Automatic-Device-Join",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (HighestAvailable)",
+      "state": null
+    },
+    {
+      "type": "Writable Scheduled Task Directory",
+      "target": "\\Microsoft\\XblGameSave\\XblGameSaveTask",
+      "severity": "HIGH",
+      "category": "ScheduledTask",
+      "description": "A privileged scheduled task executable is stored in a writable directory.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "S-1-5-18 (Unknown)",
+      "state": null
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "ActiveX Installer (AxInstSV) (AxInstSV)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "App Readiness (AppReadiness)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Application Information (Appinfo)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Application Management (AppMgmt)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "AppX Deployment Service (AppXSVC) (AppXSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "AssignedAccessManager Service (AssignedAccessManagerSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Background Intelligent Transfer Service (BITS)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Background Tasks Infrastructure Service (BrokerInfrastructure)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "BitLocker Drive Encryption Service (BDESVC)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Block Level Backup Engine Service (wbengine)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Capability Access Manager Service (camsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Certificate Propagation (CertPropSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Client License Service (ClipSVC) (ClipSVC)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "CNG Key Isolation (KeyIso)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "COM\u002B System Application (COMSysApp)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Connected User Experiences and Telemetry (DiagTrack)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Credential Manager (VaultSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Data Sharing Service (DsSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DCOM Server Process Launcher (DcomLaunch)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Declared Configuration(DC) service (dcsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Device Association Service (DeviceAssociationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Device Install Service (DeviceInstall)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Device Management Enrollment Service (DmEnrollmentSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Device Management Wireless Application Protocol (WAP) Push message Routing Service (dmwappushservice)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Device Setup Manager (DsmSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DevQuery Background Discovery Broker (DevQueryBroker)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Diagnostic Execution Service (diagsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Diagnostic System Host (WdiSystemHost)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DialogBlockingService (DialogBlockingService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Display Enhancement Service (DisplayEnhancementService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Distributed Link Tracking Client (TrkWks)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Embedded Mode (embeddedmode)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Encrypting File System (EFS) (EFS)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Enterprise App Management Service (EntAppSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Extensible Authentication Protocol (EapHost)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "File History Service (fhsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Fortemedia APO Control Service (FMAPOService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "GameInput Service (GameInputSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Geolocation Service (lfsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Google Chrome Elevation Service (GoogleChromeElevationService) (GoogleChromeElevationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Google\\Chrome\\Application\\146.0.7680.178",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "GraphicsPerfSvc (GraphicsPerfSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Group Policy Client (gpsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hotpatch Monitoring Service (hpatchmon)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Human Interface Device Service (hidserv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "HV Host Service (HvHost)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Data Exchange Service (vmickvpexchange)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Guest Service Interface (vmicguestinterface)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Guest Shutdown Service (vmicshutdown)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Heartbeat Service (vmicheartbeat)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V PowerShell Direct Service (vmicvmsession)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Remote Desktop Virtualization Service (vmicrdv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Volume Shadow Copy Requestor (vmicvss)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "IKE and AuthIP IPsec Keying Modules (IKEEXT)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Internet Connection Sharing (ICS) (SharedAccess)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Inventory and Compatibility Appraisal service (InventorySvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "IP Helper (iphlpsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "IP Translation Configuration Service (IpxlatCfgSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Kerberos Local Key Distribution Center (LocalKdc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Language Experience Service (LxpSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Local Session Manager (LSM)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "McpManagementService (McpManagementService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Account Sign-in Assistant (wlidsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft App-V Client (AppVClient)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService) (MicrosoftCopilotElevationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\Copilot\\Application\\146.0.3856.97",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Binary",
+      "target": "Microsoft Defender Antivirus Network Inspection Service (WdNisSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0\\NisSrv.exe",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Defender Antivirus Service (WinDefend)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Defender Core Service (MDCoreSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Edge Elevation Service (MicrosoftEdgeElevationService) (MicrosoftEdgeElevationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\146.0.3856.97",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Edge Update Service (edgeupdate) (edgeupdate)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Edge Update Service (edgeupdatem) (edgeupdatem)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft iSCSI Initiator Service (MSiSCSI)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Keyboard Filter (MsKeyboardFilter)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Passport (NgcSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Software Shadow Copy Provider (swprv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Store Install Service (InstallService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Natural Authentication (NaturalAuthentication)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Netlogon (Netlogon)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Connection Broker (NcbService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Connections (Netman)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Connectivity Assistant (NcaSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Setup Service (NetSetupSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Offline Files (CscService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "OpenSSH Authentication Agent (ssh-agent)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32\\OpenSSH",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Optimize drives (defragsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Parental Controls (WpcMonSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Plug and Play (PlugPlay)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Portable Device Enumerator Service (WPDBusEnum)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Power (Power)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Print Device Configuration Service (PrintDeviceConfigurationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Print Spooler (Spooler)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Printer Extensions and Notifications (PrintNotify)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Problem Reports Control Panel Support (wercplsupport)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Program Compatibility Assistant Service (PcaSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "ProtonVPN Service (ProtonVPN Service)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Proton\\VPN\\v4.3.12",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "ProtonVPN WireGuard (ProtonVPN WireGuard)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Proton\\VPN\\v4.3.12",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Realtek Bluetooth Device Manager Service (RtkBtManServ)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Recommended Troubleshooting Service (TroubleshootingSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "ReFS Dedup Service (refsdedupsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Access Auto Connection Manager (RasAuto)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Access Connection Manager (RasMan)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Desktop Configuration (SessionEnv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Desktop Services UserMode Port Redirector (UmRdpService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Retail Demo Service (RetailDemo)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Routing and Remote Access (RemoteAccess)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Secondary Logon (seclogon)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Security Accounts Manager (SamSs)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Sensor Data Service (SensorDataService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Sensor Service (SensorService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Server (LanmanServer)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service de mise \u00E0 jour Google (GoogleUpdaterService148.0.7730.0) (GoogleUpdaterService148.0.7730.0)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service interne de mise \u00E0 jour Google (GoogleUpdaterInternalService148.0.7730.0) (GoogleUpdaterInternalService148.0.7730.0)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Google\\GoogleUpdater\\148.0.7730.0",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Shared PC Account Manager (shpamsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Shell Hardware Detection (ShellHWDetection)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Smart Card Device Enumeration Service (ScDeviceEnum)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Smart Card Removal Policy (SCPolicySvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Spot Verifier (svsvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "State Repository Service (StateRepository)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Still Image Acquisition Events (WiaRpc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Storage Service (StorSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Storage Tiers Management (TieringEngineService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "SynTPEnhService (SynTPEnhService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "SysMain (SysMain)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "System Event Notification Service (SENS)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "System Events Broker (SystemEventsBroker)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Task Scheduler (Schedule)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Text Input Management Service (TextInputManagementService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Themes (Themes)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Update Orchestrator Service (UsoSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "User Experience Virtualization Service (UevAgentService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "User Manager (UserManager)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "User Profile Service (ProfSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Virtual Disk (vds)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "VirtualBox system service (VBoxSDS)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Oracle\\VirtualBox",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Visual Studio Installer Elevation Service (VSInstallerElevationService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Volume Shadow Copy (VSS)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WalletService (WalletService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Web Account Manager (TokenBroker)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Audio Endpoint Builder (AudioEndpointBuilder)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Backup (SDRSVC)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Biometric Service (WbioSrvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Camera Frame Server Monitor (FrameServerMonitor)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Defender Advanced Threat Protection Service (Sense)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Windows Defender Advanced Threat Protection",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Error Reporting Service (WerSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Health and Optimized Experiences (whesvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Insider Service (wisvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Installer (msiserver)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Management Instrumentation (Winmgmt)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Management Service (WManSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Perception Simulation Service (perceptionsimulation)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32\\PerceptionSimulation",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Push Notifications System Service (WpnService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows PushToInstall Service (PushToInstall)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Search (WSearch)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Security Service (SecurityHealthService)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Update (wuauserv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Wired AutoConfig (dot3svc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WLAN AutoConfig (WlanSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WMI Performance Adapter (wmiApSrv)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32\\wbem",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WWAN AutoConfig (WwanSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "localSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Xbox Accessory Management Service (XboxGipSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Xbox Live Auth Manager (XblAuthManager)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Xbox Live Game Save (XblGameSave)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Xbox Live Networking Service (XboxNetApiSvc)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "ZTDNS Helper service (ZTHELPER)",
+      "severity": "HIGH",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "LocalSystem",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Acc\u00E8s aux donn\u00E9es utilisateur_f1f80b (UserDataSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Agent Activation Runtime_f1f80b (AarSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Aggregated Data Platform Service (ADPSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Application Identity (AppIDSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Application Layer Gateway Service (ALG)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Auto Time Zone Updater (tzautoupdate)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "AVCTP service (BthAvctpSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Base Filtering Engine (BFE)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Bluetooth Audio Gateway Service (BTAGService)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Bluetooth Support Service (bthserv)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "BranchCache (PeerDistSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "CaptureService_f1f80b (CaptureService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Cellular Time (autotimesvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "COM\u002B Event System (EventSystem)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Connected Devices Platform Service (CDPSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "CoreMessaging (CoreMessagingRegistrar)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "CredentialEnrollmentManagerUserSvc_f1f80b (CredentialEnrollmentManagerUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Cryptographic Services (CryptSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Data Usage (DusmSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Delivery Optimization (DoSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT Authority\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DeviceAssociationBroker_f1f80b (DeviceAssociationBrokerSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DevicePicker_f1f80b (DevicePickerUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DHCP Client (Dhcp)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Diagnostic Policy Service (DPS)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Diagnostic Service Host (WdiServiceHost)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Display Policy Service (DispBrokerDesktopSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Distributed Transaction Coordinator (MSDTC)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "DNS Client (Dnscache)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Donn\u00E9es de contacts_f1f80b (PimIndexMaintenanceSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Downloaded Maps Manager (MapsBroker)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Flux d\u2019appareils_f1f80b (DevicesFlowUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Function Discovery Provider Host (fdPHost)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Function Discovery Resource Publication (FDResPub)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Hyper-V Time Synchronization Service (vmictimesync)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "H\u00F4te de synchronisation_f1f80b (OneSyncSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "IPsec Policy Agent (PolicyAgent)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "KtmRm for Distributed Transaction Coordinator (KtmRm)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Lecture en cours du service du Responsable de la session_f1f80b (NPSMSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Link-Layer Topology Discovery Mapper (lltdsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Local Profile Assistant Service (wlpasvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "MessagingService_f1f80b (MessagingService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Cloud Identity Service (cloudidsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Defender Antivirus Network Inspection Service (WdNisSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26020.6-0",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Passport Container (NgcCtnrSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Storage Spaces SMP (smphost)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Usage and Quality Insights (wuqisvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Microsoft Windows SMS Router Service. (SmsRouter)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Mobile Connectivity Management Service (McmSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT SERVICE\\McmSvc",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Net.Tcp Port Sharing Service (NetTcpPortSharing)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\Microsoft.NET\\Framework64\\v4.0.30319",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Connected Devices Auto-Setup (NcdAutoSetup)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network List Service (netprofm)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Location Awareness (NlaSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Network Store Interface Service (nsi)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "P9RdrService_f1f80b (P9RdrService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Payments and NFC/SE Manager (SEMgrSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "PenService_f1f80b (PenService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Performance Counter DLL Host (PerfHost)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\SysWow64",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Performance Logs \u0026 Alerts (pla)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Phone Service (PhoneSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "PrintWorkflow_f1f80b (PrintWorkflowUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Quality Windows Audio Video Experience (QWAVE)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Radio Management Service (RmSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Desktop Services (TermService)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT Authority\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Procedure Call (RPC) (RpcSs)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Procedure Call (RPC) Locator (RpcLocator)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Remote Registry (RemoteRegistry)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "RPC Endpoint Mapper (RpcEptMapper)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Secure Socket Tunneling Protocol Service (SstpSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Security Center (wscsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Sensor Monitoring Service (SensrSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service de restauration et de sauvegarde dans le cloud_f1f80b (CloudBackupRestoreSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service de support des utilisateurs du Bluetooth_f1f80b (BluetoothUserService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service d\u2019utilisateur Web Threat Defense_f1f80b (webthreatdefusersvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service pour utilisateur de plateforme d\u2019appareils connect\u00E9s_f1f80b (CDPUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service utilisateur ConsentUX_f1f80b (ConsentUxUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service utilisateur de diffusion et GameDVR_f1f80b (BcastDVRUserService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service utilisateur de notifications Push Windows_f1f80b (WpnUserService_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service utilisateur du kit de d\u00E9veloppement sans station d\u2019accueil_f1f80b (UdkUserSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Service utilisateur du Presse-papiers_f1f80b (cbdhsvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "Unknown",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Smart Card (SCardSvr)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "SNMP Trap (SNMPTrap)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Software Protection (sppsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "SSDP Discovery (SSDPSRV)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Stockage des donn\u00E9es utilisateur_f1f80b (UnistoreSvc_f1f80b)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "Unknown",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "TCP/IP NetBIOS Helper (lmhosts)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Telephony (TapiSrv)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Time Broker (TimeBrokerSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "UPnP Device Host (upnphost)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Warp JIT Service (WarpJITSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Web Threat Defense Service (webthreatdefsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WebClient (WebClient)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Wi-Fi Direct Services Connection Manager Service (WFDSConMgrSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Audio (Audiosrv)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Camera Frame Server (FrameServer)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Connect Now - Config Registrar (wcncsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Connection Manager (Wcmsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Defender Firewall (mpssvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Encryption Provider Host Service (WEPHOSTSVC)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Event Collector (Wecsvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Event Log (EventLog)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Font Cache Service (FontCache)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Image Acquisition (WIA) (StiSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows License Manager Service (LicenseManager)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Media Player Network Sharing Service (WMPNetworkSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\Program Files\\Windows Media Player",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows MIDI Service (midisrv)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Mobile Hotspot Service (icssvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT Authority\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Remote Management (WS-Management) (WinRM)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Time (W32Time)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Windows Virtual Audio Device Proxy Service (ApxSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WinHTTP Web Proxy Auto-Discovery Service (WinHttpAutoProxySvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Work Folders (workfolderssvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Stopped"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "Workstation (LanmanWorkstation)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\System32",
+      "principal": "NT AUTHORITY\\NetworkService",
+      "state": "Running"
+    },
+    {
+      "type": "Writable Service Directory",
+      "target": "WSAIFabricSvc (WSAIFabricSvc)",
+      "severity": "MEDIUM",
+      "category": "Service",
+      "description": "The directory containing the service executable is writable by the current identity.",
+      "evidencePath": "C:\\WINDOWS\\system32",
+      "principal": "NT AUTHORITY\\LocalService",
+      "state": "Running"
+    }
+  ],
+  "warnings": []
+}

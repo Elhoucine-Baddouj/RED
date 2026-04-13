@@ -29,6 +29,10 @@ internal static class AuditUploadClient
         string agentId = ResolveAgentId(options, report);
         string filename = $"audit_{report.Timestamp:yyyy-MM-dd_HHmmss}.json";
 
+        string? primaryIp = report.System.IPv4Addresses.Count > 0
+            ? report.System.IPv4Addresses[0]
+            : null;
+
         var payload = new
         {
             agent_id = agentId,
@@ -39,6 +43,7 @@ internal static class AuditUploadClient
             operating_system = report.System.OsVersion,
             privileges = report.System.IsAdministrator ? "administrator" : "user",
             process_id = Environment.ProcessId,
+            ip_address = primaryIp,
             architecture = RuntimeInformation.OSArchitecture.ToString().ToLowerInvariant(),
             agent_version = "myagent-audit-1.0",
             filename,
@@ -86,12 +91,6 @@ internal static class AuditUploadClient
         if (uri.Scheme is not ("http" or "https"))
         {
             throw new InvalidOperationException("Upload server URL must use http or https.");
-        }
-
-        string host = (uri.Host ?? string.Empty).Trim().ToLowerInvariant();
-        if (host is not ("localhost" or "127.0.0.1" or "::1"))
-        {
-            throw new InvalidOperationException("Upload server must be a loopback host.");
         }
 
         return new Uri($"{uri.Scheme}://{uri.Authority}");

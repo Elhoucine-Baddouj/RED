@@ -152,7 +152,7 @@ internal sealed record AuditOptions(
         Console.WriteLine("  --csv                Export CSV report");
         Console.WriteLine("  --format <value>     Output format: console, json, csv");
         Console.WriteLine("  -o, --output <path>  Custom output file path");
-        Console.WriteLine("  --server <url>       Upload the JSON report to a local listener API");
+        Console.WriteLine("  --server <url>       Upload the JSON report to the dashboard API (http/https, any host)");
         Console.WriteLine("  --listener <id>      Listener ID used for the HTTP upload");
         Console.WriteLine("  --agent-id <value>   Optional stable agent identifier for uploads");
         Console.WriteLine("  --upload-timeout <s> HTTP upload timeout in seconds");
